@@ -1,0 +1,92 @@
+/*FOOTER*/
+footer {
+  display: table;
+  width: 100%;
+  height: 42px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+}
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+}
+footer ul li {
+  float: left;
+  text-transform: uppercase;
+  color: #000000;
+}
+footer ul li a {
+  display: table;
+  color: #000000;
+  line-height: 20px;
+}
+footer ul li span {
+  display: table;
+  line-height: 20px;
+}
+footer .row > ul > li {
+  padding: 0 15px;
+  font-size: 11px;
+  border-right: solid 1px #000000;
+}
+footer .row > ul > li:first-of-type {
+  padding-left: 0;
+}
+footer .row > ul > li:last-of-type {
+  padding-right: 0;
+  border-right: none;
+}
+footer .row > ul > li.lang {}
+footer .row > ul > li.lang a {}
+footer .row > ul > li.lang a img {
+  display: table;
+  float: right;
+  margin-left: 5px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+footer .row > ul > li > a:hover {
+  text-decoration: underline;
+}
+footer ul > li > ul {
+  margin: 0;
+}
+footer ul > li > ul > li {
+  padding: 0 5px;
+  font-size: 13px;
+}
+footer ul > li > ul > li:first-of-type {
+  padding-left: 0;
+}
+footer ul > li > ul > li:last-of-type {
+  padding-right: 0;
+}
+footer ul > li > ul > li > a.fab {
+  line-height: 20px;
+}
+footer ul > li > ul > li > a.vk::after {
+  content: "\f189";
+}
+footer ul > li > ul > li > a.fb::after {
+  content: "\f39e";
+}
+footer ul > li > ul > li > a.youtube::after {
+  content: "\f167";
+}
+footer ul > li > ul > li > a.instagram::after {
+  content: "\f16d";
+}
+footer ul > li > ul > li > a.gplus::after {
+  content: "\f0d5";
+}
+footer ul > li > ul > li > a.ok::after {
+  content: "\f263";
+}
+footer ul > li > ul > li > a.telegram::after {
+  content: "\f3fe";
+}
+footer ul > li > ul > li > a:hover {
+  color: #EC008C;
+}

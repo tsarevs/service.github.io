@@ -1,0 +1,112 @@
+/*HOME*/
+
+.row.section section {
+  flex: 1;
+  -ms-flex: 0 0 33.333333%;
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+  float: left;
+  padding: 0px 5px 15px 5px;
+}
+.row.section section:nth-child(3n+1) {
+  clear: both;
+  padding: 0px 10px 15px 0px;
+}
+.row.section section:nth-child(3n+3) {
+  clear: both;
+  padding: 0px 0px 15px 10px;
+}
+.row.section section a {
+  display: table;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: #ffffff;
+  text-align: center;
+  padding: 63px 20px 88px 20px;
+  background-repeat: no-repeat;
+  -webkit-background-size: cover;
+  background-size: cover;
+  background-position: center center;
+}
+.row.section section a h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 22px;
+  font-weight: normal;
+}
+.row.section section a h5 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 300;
+}
+.row.section section a p {
+  margin-top: 0;
+  margin-bottom: 31px;
+  font-size: 13px;
+}
+body.search .row.section section a p,
+body.category .row.section section a p,
+body.archive .row.section section a p {
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.row.section section a span {
+  display: table;
+  font-size: 13px;
+  font-weight: 500;
+  border: solid 1px #ffffff;
+  padding: 16px 23px;
+  margin: 0 auto;
+  background-color: rgba(255,255,255,0);
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  -ms-transform: translateX(-50%);
+  -webkit-transform: translateX(-50%);
+  -moz-transform: translateX(-50%);
+  -o-transform: translateX(-50%);
+  transform: translateX(-50%);
+}
+.row.section section a:hover span {
+  background-color: rgba(255,255,255,1);
+}
+.row.section section:nth-child(6n+1) a {
+  background-color: #E48080;
+}
+.row.section section:nth-child(6n+2) a {
+  background-color: #9D978E;
+}
+.row.section section:nth-child(6n+3) a {
+  background-color: #F2A36B;
+}
+.row.section section:nth-child(6n+4) a {
+  background-color: #AEA9AE;
+}
+.row.section section:nth-child(6n+5) a {
+  background-color: #D7AD89;
+}
+.row.section section:nth-child(6n+6) a {
+  background-color: #CFA3BA;
+}
+.row.section section:nth-child(6n+1) a:hover span {
+  color: #E48080;
+}
+.row.section section:nth-child(6n+2) a:hover span {
+  color: #9D978E;
+}
+.row.section section:nth-child(6n+3) a:hover span {
+  color: #F2A36B;
+}
+.row.section section:nth-child(6n+4) a:hover span {
+  color: #AEA9AE;
+}
+.row.section section:nth-child(6n+5) a:hover span {
+  color: #D7AD89;
+}
+.row.section section:nth-child(6n+6) a:hover span {
+  color: #CFA3BA;
+}

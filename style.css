@@ -1,0 +1,180 @@
+@charset "utf-8";
+/*
+Theme Name: AVON service
+Theme URI: https://service.avon.kz/
+Description: Сервис для Представителей и Координаторов
+Author: zhan.shatmanov
+Author URI: https://shatmanov.com/
+Version: 2.0
+*/
+
+body, html {
+  width: 100%;
+  height: 100%;
+}
+body {
+  font-family: 'ITC Avant Garde Gothic',sans-serif;
+  padding-top: 40px;
+}
+*, ::after, ::before {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  outline: none;
+}
+input,
+button,
+.ani,
+a {
+  -webkit-transition: all .5s ease;
+  -moz-transition: all .5s ease;
+  -ms-transition: all .5s ease;
+  -o-transition: all .5s ease;
+  transition: all .5s ease;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  display: table;
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+.row {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+body.mobmenu {
+  overflow: hidden;
+}
+
+body.admin-bar main {
+  min-height: calc(100% - 40.67px - 42px - 32px);
+}
+main {
+  padding-top: 70px;
+  padding-bottom: 70px;
+  min-height: calc(100% - 40.67px - 42px);
+}
+
+.fab {
+  display: inline-block;
+  font: normal normal normal 14px/1 'Font Awesome 5 Brands';
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.far {
+  display: inline-block;
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 400;
+  font-style: normal;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.fa,
+.fas {
+  display: inline-block;
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  font-style: normal;
+  font-size: inherit;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bigSearch {
+  position: relative;
+  display: table;
+  width: 637px;
+  height: 151px;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  background-image: url(img/bigSearch.png);
+  background-repeat: no-repeat;
+  -webkit-background-size: cover;
+  background-size: cover;
+}
+.bigSearch form {
+  width: 520px;
+  height: 49px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%,-50%);
+  -webkit-transform: translate(-50%,-50%);
+  -moz-transform: translate(-50%,-50%);
+  -o-transform: translate(-50%,-50%);
+  transform: translate(-50%,-50%);
+}
+.bigSearch form input {
+  width: 100%;
+  height: 100%;
+  font-size: 16px;
+  color: #212121;
+  border-radius: 8px;
+  border: solid 1px rgba(0,0,0,.25);
+  padding: 0 56px 0 17px;
+  -webkit-box-shadow: 3px 1px 1px 0px rgba(0,0,0,0.15);
+  -moz-box-shadow: 3px 1px 1px 0px rgba(0,0,0,0.15);
+  box-shadow: 3px 1px 1px 0px rgba(0,0,0,0.15);
+}
+.bigSearch form input::placeholder {
+  color: #212121;
+}
+.bigSearch form input::-ms-input-placeholder {
+  color: #212121;
+}
+.bigSearch form input:-ms-input-placeholder {
+  color: #212121;
+}
+.bigSearch form button {
+  color: #3C4043;
+  font-size: 24px;
+  margin: 0;
+  padding: 0 16px;
+  border: none;
+  background-color: transparent;
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 49px;
+  cursor: pointer;
+}
+.bigSearch form button:hover {
+  color: #EC008C;
+}
+.bigSearch form button::after {
+  content: "\f002";
+}
+
+.title h1 {
+  width: 100%;
+  margin-top: 0px;
+  margin-bottom: 30px;
+  font-size: 44px;
+  font-weight: normal;
+}
+.title p {
+  margin-top: 0px;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+div.fancybox-content {
+  background-color: #ffffff!important;
+}

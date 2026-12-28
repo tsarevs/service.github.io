@@ -1,0 +1,67 @@
+article,
+aside {
+  display: table;
+  float: left;
+}
+
+article {
+  width: 75%;
+  padding-right: 35px;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+aside {
+  width: 25%;
+  padding-left: 20px;
+  border-left: solid 1px rgba(0,0,0,.25);
+}
+aside h2 {
+  margin-top: 0;
+  margin-bottom: 29px;
+  font-size: 16px;
+  font-weight: 500;
+}
+aside ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+aside ul li {
+  margin-bottom: 12px;
+}
+aside ul li:last-of-type {
+  margin-bottom: 0;
+}
+aside ul li a {
+  font-size: 14px;
+  color: #000000;
+}
+aside ul li::before {
+  display: inline-block;
+  font-family: 'Font Awesome 5 Free';
+  font-size: 11px;
+  font-weight: 900;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  content: "\f059";
+  color: #EC008C;
+  margin-right: 10px;
+
+  -webkit-transition: color .5s ease;
+  -moz-transition: color .5s ease;
+  -ms-transition: color .5s ease;
+  -o-transition: color .5s ease;
+  transition: color .5s ease;
+}
+aside ul li:hover::before {
+  color: #000000;
+}
+
+aside ul li.active::before {
+  color: #000000;
+}
+aside ul li.active a {
+  color: #EC008C;
+  cursor: default;
+}

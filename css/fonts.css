@@ -1,0 +1,78 @@
+@font-face {
+    font-family: 'ITC Avant Garde Gothic';
+    font-display: swap;
+    src: url('../fonts/subset-ITCAvantGardeGot-Bol.eot');
+    src: url('../fonts/subset-ITCAvantGardeGot-Bol.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/subset-ITCAvantGardeGot-Bol.woff2') format('woff2'),
+        url('../fonts/subset-ITCAvantGardeGot-Bol.woff') format('woff'),
+        url('../fonts/subset-ITCAvantGardeGot-Bol.ttf') format('truetype'),
+        url('../fonts/subset-ITCAvantGardeGot-Bol.svg#ITCAvantGardeGot-Bol') format('svg');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'ITC Avant Garde Gothic';
+    font-display: swap;
+    src: url('../fonts/subset-ITCAvantGardeGot-XtLg.eot');
+    src: url('../fonts/subset-ITCAvantGardeGot-XtLg.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/subset-ITCAvantGardeGot-XtLg.woff2') format('woff2'),
+        url('../fonts/subset-ITCAvantGardeGot-XtLg.woff') format('woff'),
+        url('../fonts/subset-ITCAvantGardeGot-XtLg.ttf') format('truetype'),
+        url('../fonts/subset-ITCAvantGardeGot-XtLg.svg#ITCAvantGardeGot-XtLg') format('svg');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'ITC Avant Garde Gothic';
+    font-display: swap;
+    src: url('../fonts/subset-ITCAvantGardeGot-Boo.eot');
+    src: url('../fonts/subset-ITCAvantGardeGot-Boo.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/subset-ITCAvantGardeGot-Boo.woff2') format('woff2'),
+        url('../fonts/subset-ITCAvantGardeGot-Boo.woff') format('woff'),
+        url('../fonts/subset-ITCAvantGardeGot-Boo.ttf') format('truetype'),
+        url('../fonts/subset-ITCAvantGardeGot-Boo.svg#ITCAvantGardeGot-Boo') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'ITC Avant Garde Gothic';
+    font-display: swap;
+    src: url('../fonts/subset-ITCAvantGardeGot-Dem.eot');
+    src: url('../fonts/subset-ITCAvantGardeGot-Dem.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/subset-ITCAvantGardeGot-Dem.woff2') format('woff2'),
+        url('../fonts/subset-ITCAvantGardeGot-Dem.woff') format('woff'),
+        url('../fonts/subset-ITCAvantGardeGot-Dem.ttf') format('truetype'),
+        url('../fonts/subset-ITCAvantGardeGot-Dem.svg#ITCAvantGardeGot-Dem') format('svg');
+    font-weight: 500;
+    font-style: normal;
+}
+
+
+
+@font-face {
+  font-family: 'Font Awesome 5 Brands';
+  font-display: swap;
+  font-style: normal;
+  font-weight: normal;
+  src: url("../fonts/fa-brands-400.eot");
+  src: url("../fonts/fa-brands-400.eot?#iefix") format("embedded-opentype"), url("../fonts/fa-brands-400.woff2") format("woff2"), url("../fonts/fa-brands-400.woff") format("woff"), url("../fonts/fa-brands-400.ttf") format("truetype"), url("../fonts/fa-brands-400.svg#fontawesome") format("svg");
+}
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/fa-regular-400.eot");
+  src: url("../fonts/fa-regular-400.eot?#iefix") format("embedded-opentype"), url("../fonts/fa-regular-400.woff2") format("woff2"), url("../fonts/fa-regular-400.woff") format("woff"), url("../fonts/fa-regular-400.ttf") format("truetype"), url("../fonts/fa-regular-400.svg#fontawesome") format("svg");
+}
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  font-display: swap;
+  font-style: normal;
+  font-weight: 900;
+  src: url("../fonts/fa-solid-900.eot");
+  src: url("../fonts/fa-solid-900.eot?#iefix") format("embedded-opentype"), url("../fonts/fa-solid-900.woff2") format("woff2"), url("../fonts/fa-solid-900.woff") format("woff"), url("../fonts/fa-solid-900.ttf") format("truetype"), url("../fonts/fa-solid-900.svg#fontawesome") format("svg");
+}
